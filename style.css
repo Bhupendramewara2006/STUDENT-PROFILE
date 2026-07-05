@@ -1,0 +1,54 @@
+/* Content Panel Defaults (Hidden initially) */
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    background-color: #ffffff;
+}
+
+/* Hostel Information Layout Box */
+.hostel-table {
+    border: 1px solid #1e88e5;
+    margin: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.table-row {
+    display: flex;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.table-row:last-child {
+    border-bottom: none;
+}
+
+/* Left Labels (Grey background) */
+.table-label {
+    width: 25%;
+    background-color: #dcdcdc;
+    color: #333;
+    padding: 12px 15px;
+    font-size: 14px;
+    font-weight: 500;
+    border-right: 1px solid #e0e0e0;
+    display: flex;
+    align-items: center;
+}
+
+/* Right Values (Light beige/cream background) */
+.table-value {
+    width: 75%;
+    background-color: #fff8eb;
+    color: #111;
+    padding: 12px 15px;
+    font-size: 14px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+}
+
+/* Handle arrow icon transition smooth rotation */
+.toggle-arrow {
+    transition: transform 0.3s ease;
+}

@@ -1,0 +1,58 @@
+<!-- HOSTEL INFORMATION Accordion Item -->
+<div class="accordion-item">
+    <div class="accordion-header" onclick="toggleAccordion(this)">
+        <div class="accordion-title">
+            <span class="icon-box yellow"><i class="fa-solid fa-hotel"></i></span>
+            HOSTEL INFORMATION
+        </div>
+        <i class="fa-solid fa-chevron-down toggle-arrow"></i>
+    </div>
+    
+    <!-- Hidden Content Panel -->
+    <div class="accordion-content">
+        <div class="hostel-table">
+            <div class="table-row">
+                <div class="table-label">Application Number</div>
+                <div class="table-value">2025739427</div>
+            </div>
+            <div class="table-row">
+                <div class="table-label">Register Number</div>
+                <div class="table-value">25MEI10067</div>
+            </div>
+            <div class="table-row">
+                <div class="table-label">Block Name</div>
+                <div class="table-value">MENS HOSTEL BLOCK-5 (BOYS HOSTEL - Block )</div>
+            </div>
+            <div class="table-row">
+                <div class="table-label">Room No.</div>
+                <div class="table-value">A605</div>
+            </div>
+            <div class="table-row">
+                <div class="table-label">Bed Type</div>
+                <div class="table-value">4- BED -NACPB</div>
+            </div>
+            <div class="table-row">
+                <div class="table-label">Mess Information</div>
+                <div class="table-value">Mess Fess - M/S MAYURI CATERERS</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript for Expand/Collapse Functionality -->
+<script>
+function toggleAccordion(header) {
+    const item = header.parentElement;
+    const content = item.querySelector('.accordion-content');
+    const arrow = header.querySelector('.toggle-arrow');
+    
+    // Toggle active class on content panel
+    if (content.style.maxHeight) {
+        content.style.maxHeight = null;
+        arrow.style.transform = 'rotate(0deg)';
+    } else {
+        content.style.maxHeight = content.scrollHeight + "px";
+        arrow.style.transform = 'rotate(180deg)';
+    }
+}
+</script>
